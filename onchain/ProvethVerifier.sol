@@ -419,5 +419,8 @@ contract ProvethVerifier {
                 }
             }
         }
+
+        // If we reach here, the proof traversal was incomplete
+        revert("Invalid proof: incomplete traversal");
     }
 }
